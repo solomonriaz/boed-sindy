@@ -1,0 +1,2361 @@
+{
+  "meta": {
+    "n_seeds": 5,
+    "budget": 8,
+    "policies": [
+      "passive",
+      "random",
+      "d_optimal",
+      "max_variance",
+      "boed_eig"
+    ],
+    "elapsed_seconds": 728.3526493330137
+  },
+  "systems": {
+    "lotka_volterra_3": {
+      "dim": 3,
+      "n_terms": 10,
+      "state_names": [
+        "P",
+        "H",
+        "A"
+      ],
+      "is_misspecified": false,
+      "true_adj": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "policies": {
+        "passive": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.8720879120879121,
+            "graph_f1_std": 0.10164591621674052,
+            "term_f1_mean": 0.489406604747162,
+            "term_f1_std": 0.21498905535078006,
+            "shd_mean": 1.8,
+            "shd_std": 1.469693845669907,
+            "coef_rel_err_mean": 1.5382390289755636,
+            "coef_rel_err_std": 1.0431778543494628,
+            "ood_rmse_mean": 3.3419592883230544,
+            "ood_rmse_std": 1.3688420781032202
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9117948717948717,
+            "graph_f1_std": 0.07636722243686679,
+            "term_f1_mean": 0.5374269005847954,
+            "term_f1_std": 0.18314833461490626,
+            "shd_mean": 1.2,
+            "shd_std": 0.9797958971132713,
+            "coef_rel_err_mean": 1.091764615166047,
+            "coef_rel_err_std": 0.5568250232515939,
+            "ood_rmse_mean": 4.01936740918963,
+            "ood_rmse_std": 0.9948451898102293
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.8589010989010989,
+            "graph_f1_std": 0.03897986686135449,
+            "term_f1_mean": 0.5006535947712418,
+            "term_f1_std": 0.09271979600236761,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": 1.1842816210796805,
+            "coef_rel_err_std": 0.5133523343534068,
+            "ood_rmse_mean": 4.147528380495834,
+            "ood_rmse_std": 1.044329167101123
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.8609523809523809,
+            "graph_f1_std": 0.04242106181203826,
+            "term_f1_mean": 0.5059511523907808,
+            "term_f1_std": 0.08928339726538964,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": 1.3575345590363341,
+            "coef_rel_err_std": 0.5004403670185672,
+            "ood_rmse_mean": 3.3696591647327536,
+            "ood_rmse_std": 1.3497311511267638
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8431318681318682,
+            "graph_f1_std": 0.03759221644636772,
+            "term_f1_mean": 0.4094838545639461,
+            "term_f1_std": 0.07971109788557729,
+            "shd_mean": 2.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": 1.3645877302984584,
+            "coef_rel_err_std": 0.39687847042341373,
+            "ood_rmse_mean": 3.3611436286690286,
+            "ood_rmse_std": 1.3467281961397437
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.8624725274725273,
+            "graph_f1_std": 0.03947013502625068,
+            "term_f1_mean": 0.4838345864661654,
+            "term_f1_std": 0.11176118398268706,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": 1.225032502639312,
+            "coef_rel_err_std": 0.29522156363738555,
+            "ood_rmse_mean": 3.327997239244346,
+            "ood_rmse_std": 1.3801216427368574
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.8565567765567765,
+            "graph_f1_std": 0.0650298601935665,
+            "term_f1_mean": 0.42736842105263156,
+            "term_f1_std": 0.07741099817258963,
+            "shd_mean": 2.0,
+            "shd_std": 0.8944271909999159,
+            "coef_rel_err_mean": 1.3102630804829463,
+            "coef_rel_err_std": 0.2939444551174336,
+            "ood_rmse_mean": 3.8960600086801698,
+            "ood_rmse_std": 1.3526131033627669
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9180952380952382,
+            "graph_f1_std": 0.030476190476190504,
+            "term_f1_mean": 0.567017543859649,
+            "term_f1_std": 0.14051919731406398,
+            "shd_mean": 1.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 1.0971080592050977,
+            "coef_rel_err_std": 0.26930151803332913,
+            "ood_rmse_mean": 2.5442584368614494,
+            "ood_rmse_std": 0.485327180691089
+          }
+        ],
+        "random": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.8720879120879121,
+            "graph_f1_std": 0.10164591621674052,
+            "term_f1_mean": 0.489406604747162,
+            "term_f1_std": 0.21498905535078006,
+            "shd_mean": 1.8,
+            "shd_std": 1.469693845669907,
+            "coef_rel_err_mean": 1.5382390289755636,
+            "coef_rel_err_std": 1.0431778543494628,
+            "ood_rmse_mean": 3.3419592883230544,
+            "ood_rmse_std": 1.3688420781032202
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9866666666666667,
+            "graph_f1_std": 0.02666666666666666,
+            "term_f1_mean": 0.8207017543859649,
+            "term_f1_std": 0.1480701754385965,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.4120340698688122,
+            "coef_rel_err_std": 0.32151029081651933,
+            "ood_rmse_mean": 2.094412491079375,
+            "ood_rmse_std": 0.6465626619043663
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.01291695480182806,
+            "coef_rel_err_std": 0.00437445183046393,
+            "ood_rmse_mean": 1.6871015639757805,
+            "ood_rmse_std": 0.016582070753607292
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.011218634579658082,
+            "coef_rel_err_std": 0.004228435823423314,
+            "ood_rmse_mean": 1.6849613242882568,
+            "ood_rmse_std": 0.014305507931875152
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.010162683096529766,
+            "coef_rel_err_std": 0.004945666648787138,
+            "ood_rmse_mean": 1.67962492583272,
+            "ood_rmse_std": 0.00969154651067518
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.008761111645094652,
+            "coef_rel_err_std": 0.0026777268245508174,
+            "ood_rmse_mean": 1.678772734385778,
+            "ood_rmse_std": 0.008614698058432313
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.008201977347321065,
+            "coef_rel_err_std": 0.0027973866146925094,
+            "ood_rmse_mean": 1.6790464499490885,
+            "ood_rmse_std": 0.007253639862274072
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.006109013623679484,
+            "coef_rel_err_std": 0.0025367409955753067,
+            "ood_rmse_mean": 1.674745502164535,
+            "ood_rmse_std": 0.004345359859547277
+          }
+        ],
+        "d_optimal": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.8720879120879121,
+            "graph_f1_std": 0.10164591621674052,
+            "term_f1_mean": 0.489406604747162,
+            "term_f1_std": 0.21498905535078006,
+            "shd_mean": 1.8,
+            "shd_std": 1.469693845669907,
+            "coef_rel_err_mean": 1.5382390289755636,
+            "coef_rel_err_std": 1.0431778543494628,
+            "ood_rmse_mean": 3.3419592883230544,
+            "ood_rmse_std": 1.3688420781032202
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9555555555555555,
+            "term_f1_std": 0.08888888888888889,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.08853454113345458,
+            "coef_rel_err_std": 0.15719373828272007,
+            "ood_rmse_mean": 1.7380702497869212,
+            "ood_rmse_std": 0.10567579466890475
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.01069552327756537,
+            "coef_rel_err_std": 0.005849994502319012,
+            "ood_rmse_mean": 1.687200970500348,
+            "ood_rmse_std": 0.010663789201013546
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9882352941176471,
+            "term_f1_std": 0.02352941176470589,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.022492180171192956,
+            "coef_rel_err_std": 0.02868906064828094,
+            "ood_rmse_mean": 1.684925377773363,
+            "ood_rmse_std": 0.008581807878069603
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.008228445885271487,
+            "coef_rel_err_std": 0.002695498431823534,
+            "ood_rmse_mean": 1.681725205463854,
+            "ood_rmse_std": 0.008191414575318523
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.008105122568046918,
+            "coef_rel_err_std": 0.0030561247147807185,
+            "ood_rmse_mean": 1.6796523013694113,
+            "ood_rmse_std": 0.006617255233091203
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.007913376645844565,
+            "coef_rel_err_std": 0.002819971022192798,
+            "ood_rmse_mean": 1.6803165139044303,
+            "ood_rmse_std": 0.007828939291670377
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.00740159059865991,
+            "coef_rel_err_std": 0.0030606946130663478,
+            "ood_rmse_mean": 1.6792173364796228,
+            "ood_rmse_std": 0.008980270564291551
+          }
+        ],
+        "max_variance": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.8720879120879121,
+            "graph_f1_std": 0.10164591621674052,
+            "term_f1_mean": 0.489406604747162,
+            "term_f1_std": 0.21498905535078006,
+            "shd_mean": 1.8,
+            "shd_std": 1.469693845669907,
+            "coef_rel_err_mean": 1.5382390289755636,
+            "coef_rel_err_std": 1.0431778543494628,
+            "ood_rmse_mean": 3.3419592883230544,
+            "ood_rmse_std": 1.3688420781032202
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9712820512820514,
+            "graph_f1_std": 0.03532138534917447,
+            "term_f1_mean": 0.7885276917784658,
+            "term_f1_std": 0.07777453704622785,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.39664574902247246,
+            "coef_rel_err_std": 0.16976337973327374,
+            "ood_rmse_mean": 2.7588414416328297,
+            "ood_rmse_std": 1.2831570465617197
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.01931565034016893,
+            "coef_rel_err_std": 0.011134646454188045,
+            "ood_rmse_mean": 1.7109604180054288,
+            "ood_rmse_std": 0.02324866475066538
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.012742458754362506,
+            "coef_rel_err_std": 0.008671240419567752,
+            "ood_rmse_mean": 1.681526542323672,
+            "ood_rmse_std": 0.007237600272599304
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.005564552082868611,
+            "coef_rel_err_std": 0.0011708870826586037,
+            "ood_rmse_mean": 1.6780652739225128,
+            "ood_rmse_std": 0.003882429682234045
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.00608682633421647,
+            "coef_rel_err_std": 0.0018026073708928138,
+            "ood_rmse_mean": 1.6767486601169856,
+            "ood_rmse_std": 0.005192028754482294
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.005345864644280582,
+            "coef_rel_err_std": 0.0019700966410259087,
+            "ood_rmse_mean": 1.6738505115520081,
+            "ood_rmse_std": 0.003784044395137916
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.004768657985149705,
+            "coef_rel_err_std": 0.0011343976167692905,
+            "ood_rmse_mean": 1.674565013059778,
+            "ood_rmse_std": 0.003791172568604905
+          }
+        ],
+        "boed_eig": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.8720879120879121,
+            "graph_f1_std": 0.10164591621674052,
+            "term_f1_mean": 0.489406604747162,
+            "term_f1_std": 0.21498905535078006,
+            "shd_mean": 1.8,
+            "shd_std": 1.469693845669907,
+            "coef_rel_err_mean": 1.5382390289755636,
+            "coef_rel_err_std": 1.0431778543494628,
+            "ood_rmse_mean": 3.3419592883230544,
+            "ood_rmse_std": 1.3688420781032202
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9580952380952381,
+            "graph_f1_std": 0.05669667072814179,
+            "term_f1_mean": 0.8111592707258343,
+            "term_f1_std": 0.1440769905711335,
+            "shd_mean": 0.6,
+            "shd_std": 0.7999999999999999,
+            "coef_rel_err_mean": 0.3574466213793891,
+            "coef_rel_err_std": 0.28356141387086004,
+            "ood_rmse_mean": 2.1461793677611998,
+            "ood_rmse_std": 0.6478944271530835
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.9866666666666667,
+            "graph_f1_std": 0.02666666666666666,
+            "term_f1_mean": 0.9333333333333332,
+            "term_f1_std": 0.13333333333333336,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.10943097073651809,
+            "coef_rel_err_std": 0.2051984729233029,
+            "ood_rmse_mean": 2.3450303101828367,
+            "ood_rmse_std": 1.327520370625137
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.011513784809486657,
+            "coef_rel_err_std": 0.010117659845253096,
+            "ood_rmse_mean": 1.6796653663724712,
+            "ood_rmse_std": 0.010214722075354166
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.005775998951785975,
+            "coef_rel_err_std": 0.002677755076482009,
+            "ood_rmse_mean": 1.6770152004503807,
+            "ood_rmse_std": 0.006745535461392022
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.006268726958491258,
+            "coef_rel_err_std": 0.0026360220043345666,
+            "ood_rmse_mean": 1.6764689871555984,
+            "ood_rmse_std": 0.005696973681193757
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.005459983180892841,
+            "coef_rel_err_std": 0.0020700224545710335,
+            "ood_rmse_mean": 1.6760795077153532,
+            "ood_rmse_std": 0.00627009431312244
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.004483998406745778,
+            "coef_rel_err_std": 0.002152766385441021,
+            "ood_rmse_mean": 1.674987612818835,
+            "ood_rmse_std": 0.005433079892556811
+          }
+        ]
+      }
+    },
+    "lorenz": {
+      "dim": 3,
+      "n_terms": 10,
+      "state_names": [
+        "x",
+        "y",
+        "z"
+      ],
+      "is_misspecified": false,
+      "true_adj": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "policies": {
+        "passive": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.825658263305322,
+            "term_f1_std": 0.14648179175291948,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.04607979490439849,
+            "coef_rel_err_std": 0.03592725194808378,
+            "ood_rmse_mean": 0.0955426350664044,
+            "ood_rmse_std": 0.08654729049169388
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9647058823529411,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.70207336523126,
+            "term_f1_std": 0.15541329799549697,
+            "shd_mean": 0.6,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.06243878877838608,
+            "coef_rel_err_std": 0.035420154488437786,
+            "ood_rmse_mean": 0.12552857266067677,
+            "ood_rmse_std": 0.05066570328900232
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.9647058823529411,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.6694922600619195,
+            "term_f1_std": 0.06657692023320108,
+            "shd_mean": 0.6,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.11947656580044579,
+            "coef_rel_err_std": 0.0912545237893504,
+            "ood_rmse_mean": 0.23770114430433065,
+            "ood_rmse_std": 0.22691427993102045
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.02352941176470589,
+            "term_f1_mean": 0.7487660327288811,
+            "term_f1_std": 0.0973916261983645,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.0632078962929857,
+            "coef_rel_err_std": 0.016302185644184116,
+            "ood_rmse_mean": 0.10065576607402701,
+            "ood_rmse_std": 0.039851078188487224
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.82,
+            "term_f1_std": 0.09273618495495704,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.04944673153361293,
+            "coef_rel_err_std": 0.021563004106552,
+            "ood_rmse_mean": 0.07082266056062048,
+            "ood_rmse_std": 0.0309471960110198
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.02352941176470589,
+            "term_f1_mean": 0.6633333333333333,
+            "term_f1_std": 0.07630348761506399,
+            "shd_mean": 0.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.08753508826758867,
+            "coef_rel_err_std": 0.01944333277298244,
+            "ood_rmse_mean": 0.1583371628311167,
+            "ood_rmse_std": 0.0444680087372191
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.6080613720681631,
+            "term_f1_std": 0.10578060727479886,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.14425247512081737,
+            "coef_rel_err_std": 0.08025642282465423,
+            "ood_rmse_mean": 0.24102312933563103,
+            "ood_rmse_std": 0.10139585903813275
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.02352941176470589,
+            "term_f1_mean": 0.7,
+            "term_f1_std": 0.16329931618554522,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.10551803270257971,
+            "coef_rel_err_std": 0.10591534878076093,
+            "ood_rmse_mean": 0.17517390936575977,
+            "ood_rmse_std": 0.15489803507898686
+          }
+        ],
+        "random": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.825658263305322,
+            "term_f1_std": 0.14648179175291948,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.04607979490439849,
+            "coef_rel_err_std": 0.03592725194808378,
+            "ood_rmse_mean": 0.0955426350664044,
+            "ood_rmse_std": 0.08654729049169388
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9529411764705882,
+            "graph_f1_std": 0.023529411764705885,
+            "term_f1_mean": 0.8178282828282828,
+            "term_f1_std": 0.11942064170117311,
+            "shd_mean": 0.8,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.021200163936765316,
+            "coef_rel_err_std": 0.01516950974252509,
+            "ood_rmse_mean": 0.0437339678299992,
+            "ood_rmse_std": 0.02451261641761857
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.02352941176470589,
+            "term_f1_mean": 0.9233333333333335,
+            "term_f1_std": 0.04636809247747852,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.010973850339393786,
+            "coef_rel_err_std": 0.0037335346829037866,
+            "ood_rmse_mean": 0.034676943743838715,
+            "ood_rmse_std": 0.012809158774462053
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.9214285714285715,
+            "term_f1_std": 0.06448382173309926,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.021040674084953574,
+            "coef_rel_err_std": 0.018565871345367652,
+            "ood_rmse_mean": 0.0482623496149404,
+            "ood_rmse_std": 0.022989747448126964
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.023529411764705885,
+            "term_f1_mean": 0.8964285714285716,
+            "term_f1_std": 0.09476070829586856,
+            "shd_mean": 0.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.025698629219488196,
+            "coef_rel_err_std": 0.0215710678508102,
+            "ood_rmse_mean": 0.05513547133923665,
+            "ood_rmse_std": 0.028635602570494
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.023529411764705885,
+            "term_f1_mean": 0.9464285714285715,
+            "term_f1_std": 0.0658538889806635,
+            "shd_mean": 0.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.014608289717625896,
+            "coef_rel_err_std": 0.018341143188443914,
+            "ood_rmse_mean": 0.036734709249498614,
+            "ood_rmse_std": 0.02601293519017943
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.023529411764705885,
+            "term_f1_mean": 0.867563025210084,
+            "term_f1_std": 0.06965692153002283,
+            "shd_mean": 0.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.03214189571950021,
+            "coef_rel_err_std": 0.020056481623684237,
+            "ood_rmse_mean": 0.062259912770903404,
+            "ood_rmse_std": 0.029195573689267482
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.023529411764705885,
+            "term_f1_mean": 0.9214285714285715,
+            "term_f1_std": 0.10202040612204072,
+            "shd_mean": 0.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.02168629190352427,
+            "coef_rel_err_std": 0.022584183761999263,
+            "ood_rmse_mean": 0.04285205211512882,
+            "ood_rmse_std": 0.032425597317992744
+          }
+        ],
+        "d_optimal": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.825658263305322,
+            "term_f1_std": 0.14648179175291948,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.04607979490439849,
+            "coef_rel_err_std": 0.03592725194808378,
+            "ood_rmse_mean": 0.0955426350664044,
+            "ood_rmse_std": 0.08654729049169388
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.8819281045751634,
+            "term_f1_std": 0.0785991940923953,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.016640749673041993,
+            "coef_rel_err_std": 0.006087178065916603,
+            "ood_rmse_mean": 0.04237239487675815,
+            "ood_rmse_std": 0.021087121544349677
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.02352941176470589,
+            "term_f1_mean": 0.8476190476190476,
+            "term_f1_std": 0.15261886189722004,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.026610869214089394,
+            "coef_rel_err_std": 0.018870580679005593,
+            "ood_rmse_mean": 0.04269341824602544,
+            "ood_rmse_std": 0.029173999209685712
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.9882352941176471,
+            "graph_f1_std": 0.02352941176470589,
+            "term_f1_mean": 0.9161904761904761,
+            "term_f1_std": 0.054009321442886976,
+            "shd_mean": 0.2,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": 0.02650640519192459,
+            "coef_rel_err_std": 0.020628927834431075,
+            "ood_rmse_mean": 0.03786391766815149,
+            "ood_rmse_std": 0.027473490069614196
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9422222222222223,
+            "term_f1_std": 0.08618097524295695,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.006798482678310199,
+            "coef_rel_err_std": 0.004140153437297913,
+            "ood_rmse_mean": 0.01755233166185436,
+            "ood_rmse_std": 0.010093606802557909
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9714285714285715,
+            "term_f1_std": 0.05714285714285716,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.014273339008878672,
+            "coef_rel_err_std": 0.018232511064418255,
+            "ood_rmse_mean": 0.025559953365039738,
+            "ood_rmse_std": 0.025879189934670574
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9714285714285715,
+            "term_f1_std": 0.05714285714285716,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.014066740953950616,
+            "coef_rel_err_std": 0.01874768577262039,
+            "ood_rmse_mean": 0.02661330623282952,
+            "ood_rmse_std": 0.025748795793550813
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9866666666666667,
+            "term_f1_std": 0.02666666666666666,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.004579996609583075,
+            "coef_rel_err_std": 0.0016876725421272833,
+            "ood_rmse_mean": 0.013497478673770342,
+            "ood_rmse_std": 0.004877059367100995
+          }
+        ],
+        "max_variance": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.825658263305322,
+            "term_f1_std": 0.14648179175291948,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.04607979490439849,
+            "coef_rel_err_std": 0.03592725194808378,
+            "ood_rmse_mean": 0.0955426350664044,
+            "ood_rmse_std": 0.08654729049169388
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.8987409700722393,
+            "term_f1_std": 0.1035098399277349,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.014457971873988337,
+            "coef_rel_err_std": 0.007852925422241173,
+            "ood_rmse_mean": 0.03906374663584706,
+            "ood_rmse_std": 0.014610560936603942
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9422222222222223,
+            "term_f1_std": 0.08618097524295695,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.011597718894388577,
+            "coef_rel_err_std": 0.005759199599772863,
+            "ood_rmse_mean": 0.03294273934715529,
+            "ood_rmse_std": 0.01040110613475647
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9733333333333334,
+            "term_f1_std": 0.03265986323710904,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.00797355486587674,
+            "coef_rel_err_std": 0.0038638805260492017,
+            "ood_rmse_mean": 0.025214134400894005,
+            "ood_rmse_std": 0.008635986329433664
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9866666666666667,
+            "term_f1_std": 0.02666666666666666,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.00533628113337274,
+            "coef_rel_err_std": 0.002748191174940897,
+            "ood_rmse_mean": 0.01930058377201828,
+            "ood_rmse_std": 0.0056019561693646394
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.003346788941176123,
+            "coef_rel_err_std": 0.0023094321707314027,
+            "ood_rmse_mean": 0.01615881088328701,
+            "ood_rmse_std": 0.004972703586086286
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9422222222222223,
+            "term_f1_std": 0.08618097524295695,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.006165921062310268,
+            "coef_rel_err_std": 0.003495875177624602,
+            "ood_rmse_mean": 0.01859928200113368,
+            "ood_rmse_std": 0.006647395119922679
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9733333333333334,
+            "term_f1_std": 0.03265986323710904,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.003864813766398497,
+            "coef_rel_err_std": 0.0012432251625370298,
+            "ood_rmse_mean": 0.015492715329773001,
+            "ood_rmse_std": 0.00653605520876467
+          }
+        ],
+        "boed_eig": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.825658263305322,
+            "term_f1_std": 0.14648179175291948,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.04607979490439849,
+            "coef_rel_err_std": 0.03592725194808378,
+            "ood_rmse_mean": 0.0955426350664044,
+            "ood_rmse_std": 0.08654729049169388
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.9764705882352942,
+            "graph_f1_std": 0.028817526385684453,
+            "term_f1_mean": 0.8987409700722393,
+            "term_f1_std": 0.1035098399277349,
+            "shd_mean": 0.4,
+            "shd_std": 0.48989794855663565,
+            "coef_rel_err_mean": 0.014457971873988337,
+            "coef_rel_err_std": 0.007852925422241173,
+            "ood_rmse_mean": 0.03906374663584706,
+            "ood_rmse_std": 0.014610560936603942
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9422222222222223,
+            "term_f1_std": 0.08618097524295695,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.011597718894388577,
+            "coef_rel_err_std": 0.005759199599772863,
+            "ood_rmse_mean": 0.03294273934715529,
+            "ood_rmse_std": 0.01040110613475647
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9733333333333334,
+            "term_f1_std": 0.03265986323710904,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.00797355486587674,
+            "coef_rel_err_std": 0.0038638805260492017,
+            "ood_rmse_mean": 0.025214134400894005,
+            "ood_rmse_std": 0.008635986329433664
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9866666666666667,
+            "term_f1_std": 0.02666666666666666,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.006135371109668573,
+            "coef_rel_err_std": 0.0028977064338029683,
+            "ood_rmse_mean": 0.024860466470984173,
+            "ood_rmse_std": 0.006428809528304701
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.95,
+            "term_f1_std": 0.06123724356957946,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.004956664341684688,
+            "coef_rel_err_std": 0.0025320799828326317,
+            "ood_rmse_mean": 0.020081552456019065,
+            "ood_rmse_std": 0.0062624065865013
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 0.9555555555555555,
+            "term_f1_std": 0.08888888888888889,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.005517746804224549,
+            "coef_rel_err_std": 0.0034981696795609125,
+            "ood_rmse_mean": 0.02408314538548144,
+            "ood_rmse_std": 0.008274948384609177
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 1.0,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": 1.0,
+            "term_f1_std": 0.0,
+            "shd_mean": 0.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": 0.003594439091569117,
+            "coef_rel_err_std": 0.000925396727806626,
+            "ood_rmse_mean": 0.019903123086276737,
+            "ood_rmse_std": 0.009745801249202138
+          }
+        ]
+      }
+    },
+    "gene_circuit_5": {
+      "dim": 5,
+      "n_terms": 21,
+      "state_names": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "is_misspecified": false,
+      "true_adj": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "policies": {
+        "passive": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7042190242190243,
+            "graph_f1_std": 0.013272499873344496,
+            "term_f1_mean": 0.1934748427672956,
+            "term_f1_std": 0.053184505545110825,
+            "shd_mean": 10.6,
+            "shd_std": 0.7999999999999999,
+            "coef_rel_err_mean": 86.72168777009624,
+            "coef_rel_err_std": 45.922523235095845,
+            "ood_rmse_mean": 5.0,
+            "ood_rmse_std": 0.0
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.5966666666666667,
+            "graph_f1_std": 0.0790305847968578,
+            "term_f1_mean": 0.11777898027898029,
+            "term_f1_std": 0.07197857303106178,
+            "shd_mean": 12.4,
+            "shd_std": 2.33238075793812,
+            "coef_rel_err_mean": 31.79110725189073,
+            "coef_rel_err_std": 42.80886550807384,
+            "ood_rmse_mean": 5.0,
+            "ood_rmse_std": 0.0
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.5916256157635468,
+            "graph_f1_std": 0.07250588962748414,
+            "term_f1_mean": 0.06385107446276861,
+            "term_f1_std": 0.03248792124939108,
+            "shd_mean": 11.2,
+            "shd_std": 1.7204650534085253,
+            "coef_rel_err_mean": 3.2339702101781826,
+            "coef_rel_err_std": 0.8660735269987957,
+            "ood_rmse_mean": 4.179549373499485,
+            "ood_rmse_std": 1.6409012530010303
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.6267877006197362,
+            "graph_f1_std": 0.10350801778323097,
+            "term_f1_mean": 0.06540322580645161,
+            "term_f1_std": 0.04219690367332822,
+            "shd_mean": 11.2,
+            "shd_std": 2.481934729198171,
+            "coef_rel_err_mean": 6.1640543991988705,
+            "coef_rel_err_std": 3.138104199288736,
+            "ood_rmse_mean": 4.867486856212908,
+            "ood_rmse_std": 0.2650262875741834
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.6026707364443739,
+            "graph_f1_std": 0.0392450718443136,
+            "term_f1_mean": 0.06297349709114414,
+            "term_f1_std": 0.04275878461980483,
+            "shd_mean": 12.4,
+            "shd_std": 1.624807680927192,
+            "coef_rel_err_mean": 5.932782634419569,
+            "coef_rel_err_std": 1.5145658383064358,
+            "ood_rmse_mean": 4.685474735504475,
+            "ood_rmse_std": 0.6290505289910493
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.5878042328042328,
+            "graph_f1_std": 0.10211895163634777,
+            "term_f1_mean": 0.18584328317365023,
+            "term_f1_std": 0.0652941336321108,
+            "shd_mean": 11.4,
+            "shd_std": 1.9595917942265424,
+            "coef_rel_err_mean": 4.159936294931002,
+            "coef_rel_err_std": 2.348967839235447,
+            "ood_rmse_mean": 3.5805074972793633,
+            "ood_rmse_std": 1.3856800246227579
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.6414942528735633,
+            "graph_f1_std": 0.08574157943292003,
+            "term_f1_mean": 0.19780058651026394,
+            "term_f1_std": 0.06882222881939506,
+            "shd_mean": 10.6,
+            "shd_std": 2.244994432064365,
+            "coef_rel_err_mean": 4.508388730248855,
+            "coef_rel_err_std": 2.0743446828586194,
+            "ood_rmse_mean": 4.447280564688769,
+            "ood_rmse_std": 0.6810568007523141
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.6293617246676201,
+            "graph_f1_std": 0.07618117206688399,
+            "term_f1_mean": 0.20391321842934745,
+            "term_f1_std": 0.07121869440508541,
+            "shd_mean": 11.0,
+            "shd_std": 2.0976176963403033,
+            "coef_rel_err_mean": 4.457138423338291,
+            "coef_rel_err_std": 1.0149714666722287,
+            "ood_rmse_mean": 3.3072367405704775,
+            "ood_rmse_std": 2.087591548624733
+          }
+        ],
+        "random": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7042190242190243,
+            "graph_f1_std": 0.013272499873344496,
+            "term_f1_mean": 0.1934748427672956,
+            "term_f1_std": 0.053184505545110825,
+            "shd_mean": 10.6,
+            "shd_std": 0.7999999999999999,
+            "coef_rel_err_mean": 86.72168777009624,
+            "coef_rel_err_std": 45.922523235095845,
+            "ood_rmse_mean": 5.0,
+            "ood_rmse_std": 0.0
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.7106382543534246,
+            "graph_f1_std": 0.08082881135749072,
+            "term_f1_mean": 0.29156041626629864,
+            "term_f1_std": 0.05512615270671981,
+            "shd_mean": 10.4,
+            "shd_std": 2.870540018881465,
+            "coef_rel_err_mean": 2.693200138019853,
+            "coef_rel_err_std": 0.3195247158936711,
+            "ood_rmse_mean": 3.688063619339773,
+            "ood_rmse_std": 1.1737668779564632
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.7995379995379996,
+            "graph_f1_std": 0.03953213799225014,
+            "term_f1_mean": 0.2760979137584959,
+            "term_f1_std": 0.037814492409211,
+            "shd_mean": 7.4,
+            "shd_std": 1.3564659966250536,
+            "coef_rel_err_mean": 3.5291470816591657,
+            "coef_rel_err_std": 0.5652509776291863,
+            "ood_rmse_mean": 3.1408267153530383,
+            "ood_rmse_std": 1.145566102331998
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.826917097629172,
+            "graph_f1_std": 0.06091496650206774,
+            "term_f1_mean": 0.45407563025210085,
+            "term_f1_std": 0.15792527545532187,
+            "shd_mean": 6.2,
+            "shd_std": 2.3151673805580453,
+            "coef_rel_err_mean": 2.6822215812920964,
+            "coef_rel_err_std": 1.067414906036036,
+            "ood_rmse_mean": 3.092370156789287,
+            "ood_rmse_std": 1.8957955202602474
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8494421537715257,
+            "graph_f1_std": 0.07035575322571559,
+            "term_f1_mean": 0.5424273209379592,
+            "term_f1_std": 0.19043526010666154,
+            "shd_mean": 5.2,
+            "shd_std": 2.7856776554368237,
+            "coef_rel_err_mean": 1.9571967035399134,
+            "coef_rel_err_std": 0.875660506447879,
+            "ood_rmse_mean": 0.29577381782805573,
+            "ood_rmse_std": 0.24079304378671768
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.9087324929971989,
+            "graph_f1_std": 0.032849180907566784,
+            "term_f1_mean": 0.6961357416529831,
+            "term_f1_std": 0.24713183404510333,
+            "shd_mean": 3.0,
+            "shd_std": 1.2649110640673518,
+            "coef_rel_err_mean": 1.3485011955564847,
+            "coef_rel_err_std": 1.199726516757837,
+            "ood_rmse_mean": 0.40848026859011677,
+            "ood_rmse_std": 0.6900385530507405
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9280884484443994,
+            "graph_f1_std": 0.05264826074911537,
+            "term_f1_mean": 0.8509127789046653,
+            "term_f1_std": 0.1491043275902694,
+            "shd_mean": 2.2,
+            "shd_std": 1.6,
+            "coef_rel_err_mean": 0.5746033611752568,
+            "coef_rel_err_std": 0.5772294002173453,
+            "ood_rmse_mean": 0.053608870517812136,
+            "ood_rmse_std": 0.06235117902566635
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9207766204874103,
+            "graph_f1_std": 0.04104072406390311,
+            "term_f1_mean": 0.8808956560680699,
+            "term_f1_std": 0.04284949680996554,
+            "shd_mean": 2.4,
+            "shd_std": 1.2000000000000002,
+            "coef_rel_err_mean": 0.4076885564793852,
+            "coef_rel_err_std": 0.1855709130919662,
+            "ood_rmse_mean": 0.031344446937631235,
+            "ood_rmse_std": 0.01392526740949687
+          }
+        ],
+        "d_optimal": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7042190242190243,
+            "graph_f1_std": 0.013272499873344496,
+            "term_f1_mean": 0.1934748427672956,
+            "term_f1_std": 0.053184505545110825,
+            "shd_mean": 10.6,
+            "shd_std": 0.7999999999999999,
+            "coef_rel_err_mean": 86.72168777009624,
+            "coef_rel_err_std": 45.922523235095845,
+            "ood_rmse_mean": 5.0,
+            "ood_rmse_std": 0.0
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.655344611528822,
+            "graph_f1_std": 0.05870820192515984,
+            "term_f1_mean": 0.18401383562673884,
+            "term_f1_std": 0.04645058694004641,
+            "shd_mean": 11.6,
+            "shd_std": 1.3564659966250536,
+            "coef_rel_err_mean": 4.892851666473006,
+            "coef_rel_err_std": 1.694648799571227,
+            "ood_rmse_mean": 4.099641309232235,
+            "ood_rmse_std": 0.7448077963908719
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.7767857142857143,
+            "graph_f1_std": 0.05113507522598695,
+            "term_f1_mean": 0.42044061302681995,
+            "term_f1_std": 0.05270828564991749,
+            "shd_mean": 7.0,
+            "shd_std": 1.2649110640673518,
+            "coef_rel_err_mean": 3.1967114357059594,
+            "coef_rel_err_std": 1.2644600015222376,
+            "ood_rmse_mean": 1.889258747750113,
+            "ood_rmse_std": 1.4076564848898476
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.786377784637547,
+            "graph_f1_std": 0.06873300798977017,
+            "term_f1_mean": 0.41089755825525537,
+            "term_f1_std": 0.226901643123709,
+            "shd_mean": 7.6,
+            "shd_std": 3.006659275674582,
+            "coef_rel_err_mean": 2.643064425372117,
+            "coef_rel_err_std": 0.9847845947487799,
+            "ood_rmse_mean": 2.2239960430128525,
+            "ood_rmse_std": 1.2638050177224303
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8252671887683011,
+            "graph_f1_std": 0.07209807242707746,
+            "term_f1_mean": 0.6417791697048664,
+            "term_f1_std": 0.17558758088003132,
+            "shd_mean": 5.6,
+            "shd_std": 2.33238075793812,
+            "coef_rel_err_mean": 0.879575795581742,
+            "coef_rel_err_std": 0.4000717405418299,
+            "ood_rmse_mean": 0.08257990350884734,
+            "ood_rmse_std": 0.052246597519259606
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.89502688172043,
+            "graph_f1_std": 0.05829764529440678,
+            "term_f1_mean": 0.7612115563839701,
+            "term_f1_std": 0.141424857437469,
+            "shd_mean": 3.2,
+            "shd_std": 1.7204650534085253,
+            "coef_rel_err_mean": 0.9191540957303962,
+            "coef_rel_err_std": 0.6347191493194345,
+            "ood_rmse_mean": 0.07792453550437245,
+            "ood_rmse_std": 0.07880659013602719
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9006060606060607,
+            "graph_f1_std": 0.07359083266259654,
+            "term_f1_mean": 0.7817385679454645,
+            "term_f1_std": 0.18551586862727884,
+            "shd_mean": 3.0,
+            "shd_std": 2.1908902300206643,
+            "coef_rel_err_mean": 0.8942630142443931,
+            "coef_rel_err_std": 0.9062790440634424,
+            "ood_rmse_mean": 0.4924858524825851,
+            "ood_rmse_std": 0.9144912197144385
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.955241935483871,
+            "graph_f1_std": 0.032668756613756615,
+            "term_f1_mean": 0.9215804597701149,
+            "term_f1_std": 0.06440990516378535,
+            "shd_mean": 1.4,
+            "shd_std": 1.019803902718557,
+            "coef_rel_err_mean": 0.2415968893707794,
+            "coef_rel_err_std": 0.152508765666575,
+            "ood_rmse_mean": 0.023059856030968474,
+            "ood_rmse_std": 0.016846508352361005
+          }
+        ],
+        "max_variance": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7042190242190243,
+            "graph_f1_std": 0.013272499873344496,
+            "term_f1_mean": 0.1934748427672956,
+            "term_f1_std": 0.053184505545110825,
+            "shd_mean": 10.6,
+            "shd_std": 0.7999999999999999,
+            "coef_rel_err_mean": 86.72168777009624,
+            "coef_rel_err_std": 45.922523235095845,
+            "ood_rmse_mean": 5.0,
+            "ood_rmse_std": 0.0
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.7068672243672244,
+            "graph_f1_std": 0.047111245874776095,
+            "term_f1_mean": 0.19248446307269837,
+            "term_f1_std": 0.061717227675653956,
+            "shd_mean": 10.0,
+            "shd_std": 1.0954451150103321,
+            "coef_rel_err_mean": 5.147511799875611,
+            "coef_rel_err_std": 2.2801149433107986,
+            "ood_rmse_mean": 4.374268396627881,
+            "ood_rmse_std": 0.7663722607602782
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.7527790346907994,
+            "graph_f1_std": 0.05154815121731685,
+            "term_f1_mean": 0.31699413094761936,
+            "term_f1_std": 0.029188450286611288,
+            "shd_mean": 8.4,
+            "shd_std": 1.3564659966250536,
+            "coef_rel_err_mean": 4.175605033790179,
+            "coef_rel_err_std": 1.9577609971907135,
+            "ood_rmse_mean": 2.4794204209265707,
+            "ood_rmse_std": 2.1391646764687757
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.7615936035290873,
+            "graph_f1_std": 0.03659922155150854,
+            "term_f1_mean": 0.3701527469820153,
+            "term_f1_std": 0.09258540308482356,
+            "shd_mean": 8.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": 3.1919627348557027,
+            "coef_rel_err_std": 0.9817158999747002,
+            "ood_rmse_mean": 2.2850627193561444,
+            "ood_rmse_std": 1.7116513226363899
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8953143867517681,
+            "graph_f1_std": 0.03807277843845282,
+            "term_f1_mean": 0.6889456980131299,
+            "term_f1_std": 0.1386276051213479,
+            "shd_mean": 3.4,
+            "shd_std": 1.3564659966250536,
+            "coef_rel_err_mean": 1.3925975483306086,
+            "coef_rel_err_std": 0.9274087317426829,
+            "ood_rmse_mean": 1.1445087189895726,
+            "ood_rmse_std": 1.3955491176167203
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.895123275768437,
+            "graph_f1_std": 0.06306261153785528,
+            "term_f1_mean": 0.8519512523072035,
+            "term_f1_std": 0.09153035445650215,
+            "shd_mean": 3.2,
+            "shd_std": 1.8330302779823362,
+            "coef_rel_err_mean": 0.4742430994058823,
+            "coef_rel_err_std": 0.2816015097823224,
+            "ood_rmse_mean": 0.039484417048976525,
+            "ood_rmse_std": 0.020968887874742503
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9446306381790253,
+            "graph_f1_std": 0.08068257875960812,
+            "term_f1_mean": 0.9308914667090418,
+            "term_f1_std": 0.08073750758827625,
+            "shd_mean": 1.6,
+            "shd_std": 2.244994432064365,
+            "coef_rel_err_mean": 0.22670595312444344,
+            "coef_rel_err_std": 0.19971267752961125,
+            "ood_rmse_mean": 0.021700337518344513,
+            "ood_rmse_std": 0.020639433330917216
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9517241379310345,
+            "graph_f1_std": 0.09655172413793105,
+            "term_f1_mean": 0.9571428571428571,
+            "term_f1_std": 0.08571428571428573,
+            "shd_mean": 1.4,
+            "shd_std": 2.8,
+            "coef_rel_err_mean": 0.10673502323014546,
+            "coef_rel_err_std": 0.17389906350981224,
+            "ood_rmse_mean": 0.014072242481694239,
+            "ood_rmse_std": 0.02163632234609506
+          }
+        ],
+        "boed_eig": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7042190242190243,
+            "graph_f1_std": 0.013272499873344496,
+            "term_f1_mean": 0.1934748427672956,
+            "term_f1_std": 0.053184505545110825,
+            "shd_mean": 10.6,
+            "shd_std": 0.7999999999999999,
+            "coef_rel_err_mean": 86.72168777009624,
+            "coef_rel_err_std": 45.922523235095845,
+            "ood_rmse_mean": 5.0,
+            "ood_rmse_std": 0.0
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.7068672243672244,
+            "graph_f1_std": 0.047111245874776095,
+            "term_f1_mean": 0.19248446307269837,
+            "term_f1_std": 0.061717227675653956,
+            "shd_mean": 10.0,
+            "shd_std": 1.0954451150103321,
+            "coef_rel_err_mean": 5.147511799875611,
+            "coef_rel_err_std": 2.2801149433107986,
+            "ood_rmse_mean": 4.374268396627881,
+            "ood_rmse_std": 0.7663722607602782
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.7891208791208791,
+            "graph_f1_std": 0.04965222745977582,
+            "term_f1_mean": 0.33418054813403647,
+            "term_f1_std": 0.04780603409418743,
+            "shd_mean": 7.6,
+            "shd_std": 1.9595917942265424,
+            "coef_rel_err_mean": 3.857658044062088,
+            "coef_rel_err_std": 1.5400531968588924,
+            "ood_rmse_mean": 3.7525318574035724,
+            "ood_rmse_std": 1.8572692941992315
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.8070725869112966,
+            "graph_f1_std": 0.037689235242791365,
+            "term_f1_mean": 0.3995140289748762,
+            "term_f1_std": 0.15621284732802013,
+            "shd_mean": 6.6,
+            "shd_std": 1.3564659966250536,
+            "coef_rel_err_mean": 2.962893998633745,
+            "coef_rel_err_std": 1.3826746727650328,
+            "ood_rmse_mean": 1.8448221582689015,
+            "ood_rmse_std": 1.985310902174928
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8879070660522274,
+            "graph_f1_std": 0.02918323619794751,
+            "term_f1_mean": 0.6817166351291081,
+            "term_f1_std": 0.15626728458774672,
+            "shd_mean": 3.6,
+            "shd_std": 1.019803902718557,
+            "coef_rel_err_mean": 1.87540305849847,
+            "coef_rel_err_std": 1.7241471634319385,
+            "ood_rmse_mean": 1.087020827671054,
+            "ood_rmse_std": 1.9595704321734413
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.8730563420635724,
+            "graph_f1_std": 0.04083682508514637,
+            "term_f1_mean": 0.8036612108692196,
+            "term_f1_std": 0.08408355961269373,
+            "shd_mean": 4.0,
+            "shd_std": 1.2649110640673518,
+            "coef_rel_err_mean": 0.543327313077418,
+            "coef_rel_err_std": 0.17597386352234556,
+            "ood_rmse_mean": 0.04580909559028827,
+            "ood_rmse_std": 0.020844104449711593
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.968939393939394,
+            "graph_f1_std": 0.02795341625378044,
+            "term_f1_mean": 0.8885997067448681,
+            "term_f1_std": 0.10663163990068789,
+            "shd_mean": 1.0,
+            "shd_std": 0.8944271909999159,
+            "coef_rel_err_mean": 0.4950954875073147,
+            "coef_rel_err_std": 0.46605510909314063,
+            "ood_rmse_mean": 0.04127640096898733,
+            "ood_rmse_std": 0.04979034002878472
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9939393939393939,
+            "graph_f1_std": 0.01212121212121211,
+            "term_f1_mean": 0.9696969696969697,
+            "term_f1_std": 0.0606060606060606,
+            "shd_mean": 0.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": 0.09845394289133161,
+            "coef_rel_err_std": 0.16420208153479404,
+            "ood_rmse_mean": 0.007254389322501517,
+            "ood_rmse_std": 0.00902377129654151
+          }
+        ]
+      }
+    },
+    "repressilator_misspec": {
+      "dim": 3,
+      "n_terms": 20,
+      "state_names": [
+        "A",
+        "B",
+        "C"
+      ],
+      "is_misspecified": true,
+      "true_adj": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "policies": {
+        "passive": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7828571428571427,
+            "graph_f1_std": 0.0342857142857143,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 4.105899605380733,
+            "ood_rmse_std": 0.7338485252462611
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 2.260366954491999,
+            "ood_rmse_std": 0.6790365168193022
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.7828571428571429,
+            "graph_f1_std": 0.0342857142857143,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.8207467020474688,
+            "ood_rmse_std": 0.5882656450698011
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.7828571428571429,
+            "graph_f1_std": 0.034285714285714294,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 3.967372319393712,
+            "ood_rmse_std": 1.2961725643734183
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.7350839953446588,
+            "ood_rmse_std": 0.42119420703801436
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 2.22300899126454,
+            "ood_rmse_std": 1.1154000995988371
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.7828571428571429,
+            "graph_f1_std": 0.034285714285714294,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 2.7462809485977284,
+            "ood_rmse_std": 1.3881004959770833
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.7828571428571429,
+            "graph_f1_std": 0.034285714285714294,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 2.86687676941401,
+            "ood_rmse_std": 1.0835821752539692
+          }
+        ],
+        "random": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7828571428571427,
+            "graph_f1_std": 0.0342857142857143,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 4.105899605380733,
+            "ood_rmse_std": 0.7338485252462611
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.8114285714285716,
+            "graph_f1_std": 0.02285714285714282,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.8,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 3.1101852008720803,
+            "ood_rmse_std": 0.549828403259355
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.8114285714285716,
+            "graph_f1_std": 0.02285714285714282,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.8,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.768043158529127,
+            "ood_rmse_std": 0.9991519510786193
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.4428768226719386,
+            "ood_rmse_std": 1.187834518212663
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.1261289811378223,
+            "ood_rmse_std": 1.2605044093052387
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.8228571428571427,
+            "graph_f1_std": 0.027994168488950564,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.6,
+            "shd_std": 0.4898979485566356,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.0872393352072123,
+            "ood_rmse_std": 0.7528200846924179
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.8474725274725274,
+            "graph_f1_std": 0.0456296765621485,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.2,
+            "shd_std": 0.7483314773547882,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.8179555752506273,
+            "ood_rmse_std": 0.7324126382855151
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.8589010989010989,
+            "graph_f1_std": 0.0389798668613545,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.7648844451976405,
+            "ood_rmse_std": 0.7687219853874795
+          }
+        ],
+        "d_optimal": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7828571428571427,
+            "graph_f1_std": 0.0342857142857143,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 4.105899605380733,
+            "ood_rmse_std": 0.7338485252462611
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.6415688594102602,
+            "ood_rmse_std": 0.3331936283594696
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.8342857142857143,
+            "graph_f1_std": 0.02799416848895056,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.4,
+            "shd_std": 0.4898979485566356,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.6020287451876065,
+            "ood_rmse_std": 0.3171086870288096
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.8457142857142858,
+            "graph_f1_std": 0.02285714285714282,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.6321492721746629,
+            "ood_rmse_std": 1.0282448132177808
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8589010989010989,
+            "graph_f1_std": 0.03897986686135449,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.1550415945380799,
+            "ood_rmse_std": 1.2354951280504256
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.8589010989010989,
+            "graph_f1_std": 0.03897986686135449,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.762536369173963,
+            "ood_rmse_std": 0.7613091175443593
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.8720879120879121,
+            "graph_f1_std": 0.04656851916711747,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.8,
+            "shd_std": 0.7483314773547883,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.4753650355545151,
+            "ood_rmse_std": 0.6102457273353312
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.90989010989011,
+            "graph_f1_std": 0.026373626373626412,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.2,
+            "shd_std": 0.4,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.4409624164628087,
+            "ood_rmse_std": 0.6267306952218386
+          }
+        ],
+        "max_variance": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7828571428571427,
+            "graph_f1_std": 0.0342857142857143,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 4.105899605380733,
+            "ood_rmse_std": 0.7338485252462611
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.833140868882109,
+            "ood_rmse_std": 0.0977440626946012
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.8114285714285714,
+            "graph_f1_std": 0.022857142857142822,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.8,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.4808788864307697,
+            "ood_rmse_std": 0.6371617545194805
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.8114285714285714,
+            "graph_f1_std": 0.022857142857142822,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.8,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.7600665353600989,
+            "ood_rmse_std": 0.7620291951520164
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8742857142857143,
+            "graph_f1_std": 0.06663945022680343,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.8,
+            "shd_std": 0.9797958971132713,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.20968475462869698,
+            "ood_rmse_std": 0.15421240537942937
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.9006593406593406,
+            "graph_f1_std": 0.06767517979399641,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.4,
+            "shd_std": 1.019803902718557,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.41660463599291225,
+            "ood_rmse_std": 0.636830516291375
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9252747252747253,
+            "graph_f1_std": 0.04525551710323957,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.10562371925072174,
+            "ood_rmse_std": 0.05127956367962662
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9384615384615385,
+            "graph_f1_std": 0.03076923076923075,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 0.8,
+            "shd_std": 0.4000000000000001,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.07816285075653659,
+            "ood_rmse_std": 0.01601032915757021
+          }
+        ],
+        "boed_eig": [
+          {
+            "n_experiments": 1,
+            "graph_f1_mean": 0.7828571428571427,
+            "graph_f1_std": 0.0342857142857143,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.2,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 4.105899605380733,
+            "ood_rmse_std": 0.7338485252462611
+          },
+          {
+            "n_experiments": 2,
+            "graph_f1_mean": 0.8,
+            "graph_f1_std": 0.0,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 3.0,
+            "shd_std": 0.0,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.7848923851319878,
+            "ood_rmse_std": 0.02405099307980186
+          },
+          {
+            "n_experiments": 3,
+            "graph_f1_mean": 0.8342857142857142,
+            "graph_f1_std": 0.02799416848895056,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.4,
+            "shd_std": 0.4898979485566356,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.902294231962394,
+            "ood_rmse_std": 0.6967609471811791
+          },
+          {
+            "n_experiments": 4,
+            "graph_f1_mean": 0.8114285714285716,
+            "graph_f1_std": 0.02285714285714282,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.8,
+            "shd_std": 0.39999999999999997,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 1.015975947102204,
+            "ood_rmse_std": 0.6316339344881068
+          },
+          {
+            "n_experiments": 5,
+            "graph_f1_mean": 0.8474725274725274,
+            "graph_f1_std": 0.0456296765621485,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.2,
+            "shd_std": 0.7483314773547882,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.43266008317482985,
+            "ood_rmse_std": 0.6232391320301813
+          },
+          {
+            "n_experiments": 6,
+            "graph_f1_mean": 0.8589010989010989,
+            "graph_f1_std": 0.03897986686135449,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 2.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.1140598176197138,
+            "ood_rmse_std": 0.03580125504373872
+          },
+          {
+            "n_experiments": 7,
+            "graph_f1_mean": 0.9252747252747253,
+            "graph_f1_std": 0.04525551710323957,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.09002089679849497,
+            "ood_rmse_std": 0.012727591121313634
+          },
+          {
+            "n_experiments": 8,
+            "graph_f1_mean": 0.9252747252747253,
+            "graph_f1_std": 0.04525551710323957,
+            "term_f1_mean": NaN,
+            "term_f1_std": NaN,
+            "shd_mean": 1.0,
+            "shd_std": 0.6324555320336759,
+            "coef_rel_err_mean": NaN,
+            "coef_rel_err_std": NaN,
+            "ood_rmse_mean": 0.07908330866672675,
+            "ood_rmse_std": 0.017720296379453954
+          }
+        ]
+      }
+    }
+  },
+  "weak_vs_fd_ablation": {
+    "0.005": {
+      "fd_ard": {
+        "term_f1": 0.7134502923976608,
+        "coef_rel_err": 0.020892513881059255,
+        "shd": 0.0
+      },
+      "weak_ard": {
+        "term_f1": 1.0,
+        "coef_rel_err": 0.000857111986524829,
+        "shd": 0.0
+      },
+      "weak_stlsq": {
+        "term_f1": 0.9743589743589745,
+        "coef_rel_err": 0.028018930002043498,
+        "shd": 0.3333333333333333
+      }
+    },
+    "0.02": {
+      "fd_ard": {
+        "term_f1": 0.8425925925925926,
+        "coef_rel_err": 0.025986621883921212,
+        "shd": 0.0
+      },
+      "weak_ard": {
+        "term_f1": 0.9361111111111112,
+        "coef_rel_err": 0.007275102815356098,
+        "shd": 0.0
+      },
+      "weak_stlsq": {
+        "term_f1": 0.9743589743589745,
+        "coef_rel_err": 0.03084723207166837,
+        "shd": 0.3333333333333333
+      }
+    },
+    "0.05": {
+      "fd_ard": {
+        "term_f1": 0.7491830065359477,
+        "coef_rel_err": 0.06984922039327414,
+        "shd": 0.6666666666666666
+      },
+      "weak_ard": {
+        "term_f1": 0.7595029239766081,
+        "coef_rel_err": 0.033027519629345276,
+        "shd": 0.0
+      },
+      "weak_stlsq": {
+        "term_f1": 0.8583333333333334,
+        "coef_rel_err": 0.0536509250772585,
+        "shd": 0.0
+      }
+    },
+    "0.1": {
+      "fd_ard": {
+        "term_f1": 0.6016864295125165,
+        "coef_rel_err": 0.22119194334093964,
+        "shd": 1.0
+      },
+      "weak_ard": {
+        "term_f1": 0.6936026936026937,
+        "coef_rel_err": 0.09016679358956191,
+        "shd": 0.3333333333333333
+      },
+      "weak_stlsq": {
+        "term_f1": 0.7047138047138047,
+        "coef_rel_err": 0.17428695268563046,
+        "shd": 0.3333333333333333
+      }
+    },
+    "0.18": {
+      "fd_ard": {
+        "term_f1": 0.4886609686609687,
+        "coef_rel_err": 0.5399736779247991,
+        "shd": 1.0
+      },
+      "weak_ard": {
+        "term_f1": 0.5423978919631094,
+        "coef_rel_err": 0.30687903687480933,
+        "shd": 1.0
+      },
+      "weak_stlsq": {
+        "term_f1": 0.48869731800766286,
+        "coef_rel_err": 0.4232307379208456,
+        "shd": 1.0
+      }
+    }
+  }
+}
