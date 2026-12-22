@@ -1,7 +1,10 @@
 # boed-sindy
 
-**Don't passively observe a dynamical system—intervene where competing causal hypotheses disagree most.**
-Active causal discovery of sparse nonlinear ODE wiring diagrams combining **Weak-Form (integral) SINDy**, closed-form **Bayesian ARD (Sparse Bayesian Learning)** posteriors, and **Expected Information Gain (BOED-EIG)** experimental design.
+**Works out the equations behind a system by choosing which experiment to run next.**
+
+Watching a system run often isn't enough to tell which parts drive which. This project picks the experiment where the possible explanations disagree most, runs it, and updates its guess. On a simulated 5-gene circuit it gets 0.20 connections wrong on average. Watching passively gets 11.00 wrong, and random experiments get 2.40 wrong.
+
+Under the hood: weak-form SINDy, sparse Bayesian learning and expected information gain.
 
 ![CI](https://github.com/solomonriaz/boed-sindy/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
