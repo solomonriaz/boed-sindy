@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import numpy as np
+import pytest
 
-from boed_sindy.benchmark import run_episode
+from boed_sindy.benchmark import _eval_ood_rollout_rmse, run_episode
 from boed_sindy.sindy import Trajectory, build_weak_form_system, evaluate_discovery, fit_ard_sindy
 from boed_sindy.systems import make_system
 
@@ -40,3 +41,11 @@ def test_repressilator_misspecified_runs_cleanly() -> None:
     ep = run_episode(sys_r, "boed_eig", budget=4, seed=1)
     assert len(ep["history"]) == 4
     assert np.isfinite(ep["history"][-1]["graph_f1"])
+
+
+@pytest.mark.parametrize("name", ["lotka_volterra_3", "lorenz", "gene_circuit_5"])
+def test_true_equations_have_no_rollout_error(name: str) -> None:
+    system = make_system(name)
+    assert system.true_xi is not None
+    assert _eval_ood_rollout_rmse(system, system.true_xi) == pytest.approx(0.0, abs=1e-9)
+    assert _eval_ood_rollout_rmse(system, np.zeros_like(system.true_xi)) > 0.1
