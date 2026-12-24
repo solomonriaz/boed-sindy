@@ -25,6 +25,8 @@ def _eval_ood_rollout_rmse(system: ODESystem, xi_hat: np.ndarray) -> float:
     rmses = []
     for ood in system.ood_interventions():
         _, x_true, _ = system.simulate(ood, rng=None, noise_std=0.0)
+        if not np.all(np.isfinite(x_true)) or np.max(np.abs(x_true)) > system.clip_bound * 2.5:
+            continue  # the real system blows up here, so even its exact equations would fail
         _, x_pred, _ = system.simulate(ood, rng=None, noise_std=0.0, xi_override=xi_hat)
         if not np.all(np.isfinite(x_pred)) or np.max(np.abs(x_pred)) > system.clip_bound * 2.5:
             rmses.append(5.0)

@@ -63,11 +63,11 @@ Metrics at total budget `N = 8` (1 baseline + 7 selected experiments), mean acro
 
 | System | Policy | Graph F1 ↑ | Term F1 ↑ | SHD ↓ | Coef Rel Err ↓ | OOD Rollout RMSE ↓ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| `lotka_volterra_3` | `passive` | 0.918 | 0.567 | 1.20 | 1.097 | 2.544 |
-| `lotka_volterra_3` | `random` | **1.000** | **1.000** | **0.00** | 0.006 | **1.675** |
-| `lotka_volterra_3` | `d_optimal` | **1.000** | **1.000** | **0.00** | 0.007 | 1.679 |
-| `lotka_volterra_3` | `max_variance` | **1.000** | **1.000** | **0.00** | 0.005 | **1.675** |
-| `lotka_volterra_3` | **`boed_eig`** | **1.000** | **1.000** | **0.00** | **0.004** | **1.675** |
+| `lotka_volterra_3` | `passive` | 0.918 | 0.567 | 1.20 | 1.097 | 1.316 |
+| `lotka_volterra_3` | `random` | **1.000** | **1.000** | **0.00** | 0.006 | **0.012** |
+| `lotka_volterra_3` | `d_optimal` | **1.000** | **1.000** | **0.00** | 0.007 | 0.019 |
+| `lotka_volterra_3` | `max_variance` | **1.000** | **1.000** | **0.00** | 0.005 | **0.012** |
+| `lotka_volterra_3` | **`boed_eig`** | **1.000** | **1.000** | **0.00** | **0.004** | **0.012** |
 | `lorenz` | `passive` | 0.988 | 0.700 | 0.20 | 0.106 | 0.175 |
 | `lorenz` | `random` | 0.988 | 0.921 | 0.20 | 0.022 | 0.043 |
 | `lorenz` | `d_optimal` | **1.000** | 0.987 | **0.00** | 0.005 | **0.013** |
@@ -88,7 +88,7 @@ Metrics at total budget `N = 8` (1 baseline + 7 selected experiments), mean acro
 
 - **Library misspecification caps exact discovery.** On `repressilator_misspec`, polynomial approximations capture local trajectories accurately (`OOD RMSE = 0.079`) yet still add spurious degree-3 cross-edges (`SHD = 0.80–1.00`).
 - **Simple 3-species systems saturate quickly.** On `lotka_volterra_3`, all active policies reach `term F1 = 1.000` within 3–4 experiments; the advantage of `BOED-EIG` over simpler heuristics widens sharply as dimensionality and sparsity grow (`gene_circuit_5`, 105 terms).
-- **Lotka–Volterra OOD rollout note.** One held-out `ood` perturbation on `lotka_volterra_3` triggers a stiff/divergent population transient clipped at the evaluation cap (`1.675` across all exact models).
+- **Lotka–Volterra OOD rollout note.** `OOD RMSE` averages two of the three held-out perturbations there. The third pushes a population below zero, and the real system itself blows up, so no model can be scored on it.
 - **Full-state observation assumed.** Hidden/latent species (partial observability) and non-Gaussian observation noise are not modeled.
 
 ## Quickstart
